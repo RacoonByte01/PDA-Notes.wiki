@@ -24,8 +24,6 @@ Cada cuenta está separada y sus datos están cifrados con AES.
 <img src="https://github.com/user-attachments/assets/c5837cfc-654c-47be-a6f7-54f97179c973" /> 
 </details>
 
-
-
 ---
 
 ### 🔐 Iniciar sesión
@@ -51,6 +49,10 @@ Se encuentra en el lado superior izquierdo y permite entrar en los diferentes mo
 
 Las notas se guardan cifradas y localmente en tu dispositivo.
 
+<details><summary>Demo</summary>
+<img src="https://github.com/user-attachments/assets/ea312644-5d80-4c63-a597-d9dd373e1a2a" />
+</details>
+
 ---
 
 ### 📅 Crear un evento
@@ -65,6 +67,10 @@ Las notas se guardan cifradas y localmente en tu dispositivo.
    - Descripción
 4. Guardando el contenido con el botón 💾 en el menú desplegable abajo a la derecha.
 
+<details><summary>Demo</summary>
+<img src="https://github.com/user-attachments/assets/19a7a58c-883e-47c2-8a44-928a4289bff1" />
+</details>
+
 ---
 
 ### ✏️ Editar o eliminar elementos
@@ -72,6 +78,25 @@ Las notas se guardan cifradas y localmente en tu dispositivo.
 1. Selecciona la nota o evento que deseas editar o eliminar.
 2. Para **editar**, toca sobre él y editalo guardando el contenido con el botón 💾 en el menú desplegable abajo a la derecha.
 3. Para **eliminar**, toca sobre el botón 🗑️ en el menú desplegable abajo a la derecha.
+
+---
+
+### ⚙️ Modificar ajustes del editor
+
+1. En el botón hamburguesa seleccionar la opción de ajustes.
+2. Elegir los ajustes a modificar.
+   - Cambiar fondo.
+
+      > Seleccionar el fondo *(última opción)* personalizado y activarlo *(primera opción)*.
+
+   - Poner título por defecto a las notas.
+   - Cambiar fuente de las letras.
+
+<details><summary>Demo</summary>
+<img src="https://github.com/user-attachments/assets/bf9bee31-9b9f-4411-86fc-1df81f6fd6ff" />
+
+
+</details>
 
 ---
 
