@@ -20,6 +20,12 @@ Bienvenido a la guía de usuario de **PDA - Notes**, una aplicación móvil cent
 
 Cada cuenta está separada y sus datos están cifrados con AES.
 
+<details><summary>Demo</summary>
+<img src="https://github.com/user-attachments/assets/c5837cfc-654c-47be-a6f7-54f97179c973" /> 
+</details>
+
+
+
 ---
 
 ### 🔐 Iniciar sesión
