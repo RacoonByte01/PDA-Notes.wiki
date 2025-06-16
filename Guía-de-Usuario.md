@@ -6,7 +6,7 @@ Bienvenido a la guía de usuario de **PDA - Notes**, una aplicación móvil cent
 
 ## 🚀 Inicio rápido
 
-## 👤 Crear un nuevo usuario
+### 👤 Crear un nuevo usuario
 
 1. Abre la aplicación.
 2. Toca en **“Crear cuenta”**.
@@ -22,7 +22,7 @@ Cada cuenta está separada y sus datos están cifrados con AES.
 
 ---
 
-## 🔐 Iniciar sesión
+### 🔐 Iniciar sesión
 
 1. En la pantalla principal, selecciona un usuario existente.
 2. Ingresa tu contraseña.
@@ -32,7 +32,7 @@ Cada cuenta está separada y sus datos están cifrados con AES.
 
 ---
 
-## 🍔 Selecionar modo *(en el menu hamburguesa)*
+### 🍔 Selecionar modo *(en el menu hamburguesa)*
 
 Se encuentra en el lado superior izquierdo y permite entrar en los diferentes modos (notas, eventos) así como entrar en el menú de ajustes.
 
@@ -47,7 +47,7 @@ Las notas se guardan cifradas y localmente en tu dispositivo.
 
 ---
 
-## 📅 Crear un evento
+### 📅 Crear un evento
 
 1. Entrar en el modo eventos.
 2. Toca **➕** "Evento".
@@ -61,7 +61,7 @@ Las notas se guardan cifradas y localmente en tu dispositivo.
 
 ---
 
-## ✏️ Editar o eliminar elementos
+### ✏️ Editar o eliminar elementos
 
 1. Selecciona la nota o evento que deseas editar o eliminar.
 2. Para **editar**, toca sobre él y editalo guardando el contenido con el botón 💾 en el menú desplegable abajo a la derecha.
