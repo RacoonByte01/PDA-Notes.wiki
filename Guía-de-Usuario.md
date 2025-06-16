@@ -36,7 +36,7 @@ Cada cuenta está separada y sus datos están cifrados con AES.
 
 Se encuentra en el lado superior izquierdo y permite entrar en los diferentes modos (notas, eventos) así como entrar en el menú de ajustes.
 
-## 📝 Crear una nota
+### 📝 Crear una nota
 
 1. Entrar en el modo notas *(modo pordefecto al entrar en la app)*.
 2. Dentro de tu cuenta, toca el botón **➕** *(crear)*.
