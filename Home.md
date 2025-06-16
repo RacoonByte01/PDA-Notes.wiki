@@ -14,7 +14,7 @@ Aplicación móvil que permite a múltiples usuarios crear, editar y gestionar e
 
 | Funcionalidad               | Descripción                                                         |
 |----------------------------|---------------------------------------------------------------------|
-| ✅ Gestión de eventos/notas | Crear, editar y eliminar notas o eventos personales y compartidos. |
+| ✅ Gestión de eventos/notas | Crear, editar y eliminar notas o eventos personales. |
 | 👥 Multiusuario             | Cada usuario tiene su propio entorno privado de trabajo.            |
 | 📱 Offline                  | No necesita conexión a internet para funcionar.                     |
 | 🔐 Cifrado AES              | Seguridad de los datos locales mediante cifrado AES.                |
