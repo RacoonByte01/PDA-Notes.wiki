@@ -28,7 +28,7 @@ Cada cuenta está separada y sus datos están cifrados con AES.
 
 ### 🔐 Iniciar sesión
 
-1. En la pantalla principal, selecciona un usuario existente.
+1. En la pantalla principal, selecciona un usuario existente ingresando el correo.
 2. Ingresa tu contraseña.
 3. Si los datos coinciden, accederás a tu panel personal de notas y eventos.
 
