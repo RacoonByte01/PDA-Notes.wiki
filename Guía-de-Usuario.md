@@ -14,7 +14,7 @@ Bienvenido a la guía de usuario de **PDA - Notes**, una aplicación móvil cent
    - Nombre de usuario *(minimo 4 carácteres)*
    - Correo electronico *(no se validará)*
    - Contraseña *(se almacenará con hash MD5)* *(Minimo 8 carácteres)*
-   - Telefono *(Validara que tenga 9 digitos)*
+   - Teléfono *(Validara que tenga 9 digitos)*
    - Marcar terminos y condiciones
 4. Registrar y accede a tu cuenta.
 
