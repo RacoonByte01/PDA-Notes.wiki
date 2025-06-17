@@ -9,7 +9,7 @@ Bienvenido a la guía de usuario de **PDA - Notes**, una aplicación móvil cent
 ### 👤 Crear un nuevo usuario
 
 1. Abre la aplicación.
-2. Toca en **“Crear cuenta”**.
+2. Toca en *"Registrar"*
 3. Ingresa:
    - Nombre de usuario *(minimo 4 carácteres)*
    - Correo electronico *(no se validará)*
